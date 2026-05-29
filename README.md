@@ -33,7 +33,7 @@ The project was built using **Excel, MySQL, Python, and Power BI** to simulate a
 
 ## 📂 Project Files
 
-### Dataset
+### Dataset [https://www.kaggle.com/datasets/apoorvaappz/global-super-store-dataset]
 
 * `Global_superstore2.csv` → Raw dataset used for analysis.
 
